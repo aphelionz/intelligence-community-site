@@ -1,0 +1,6 @@
+# Local files that are not part of the site
+.DS_Store
+*.mp3
+*.wav
+*.zip
+sp404mk2_sys_*/
